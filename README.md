@@ -23,6 +23,6 @@ Most of my repos are private uni work, so not much shows here yet.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,go,lua,linux,git&theme=dark" alt="Python, PyTorch, Go, Lua, Linux, Git">
+<img src="https://skillicons.dev/icons?i=python,pytorch,c,java,go,lua,linux,git&theme=dark" alt="Python, PyTorch, C, Java, Go, Lua, Linux, Git">
 
 </div>
