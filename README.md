@@ -1,4 +1,4 @@
-<div align="center">
+[<div align="center">
 
 <h2>Jacob Xie</h2>
 
@@ -26,3 +26,4 @@ Most of my repos are private uni work, so not much shows here yet.
 <img src="https://skillicons.dev/icons?i=python,pytorch,c,java,go,lua,linux,git&theme=dark" alt="Python, PyTorch, C, Java, Go, Lua, Linux, Git">
 
 </div>
+](https://github.com/topics/profile-readme)
